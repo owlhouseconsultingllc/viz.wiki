@@ -2,18 +2,18 @@ Installation Notes: Using MySQL create the database and associated credentials, 
 
 The default admin credentials are as follows:
 
-  username: admin
-  password: admin
+     username: admin
+     password: admin
 
 The default editor credentials are as follows(no user admin access):
 
-  username: edit
-  password: edit
+     username: edit
+     password: edit
 
 The default view-only credentials are as follows(no edit or user admin access):
 
-  username: demo
-  password: demo
+     username: demo
+     password: demo
 
 Sample Data Installation Notes(Optional): For examples/sample data, create a database named sampledb and run the sampledb.sql. Next, run the tabs.sql and visualizations.sql on the viz database. The visualizations will need to be updated with the correct connection/authentication information by clicking on the cog icon, going in to Manage Visualizations, and editing each.
 
