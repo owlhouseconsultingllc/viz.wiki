@@ -1,0 +1,48 @@
+**Name:**
+The name must be a unique html object name *(no spaces or special characters)*
+
+**Title:**
+Name displayed on the screen
+
+**Tab:**
+Tab in which you would like visualization to appear
+
+**Position:**
+Position on tab which the visualization will appear
+
+**Size:**
+Bootstrap width *(col-md-6 or col-md-12)*
+
+**Class:**
+Custom class for visualization
+
+**Type:**
+Visualization type (line, bar, scatter, etc.)
+
+**DBType:**
+Database Type *(MySQL or MS-SQL)*
+
+**DBHost:**
+Database server name or IP
+
+**DBName:**
+Database name
+
+**DBUser:**
+Database username
+
+**DBPass:**
+Database password
+
+**Query:**
+SQL query *(or other "query" information for the visualization type)*
+
+**Height Override:**
+Customize visualization height *(Default 250px)*
+
+**Date Format Override:**
+D3 date format settings *(Default %Y-%m-%d)*
+
+
+**Notes:**
+Notes section
