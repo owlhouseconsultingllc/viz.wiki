@@ -45,4 +45,4 @@ D3 date format settings *(Default %Y-%m-%d)*
 
 
 **Notes:**
-Notes section
+This section is for notes
