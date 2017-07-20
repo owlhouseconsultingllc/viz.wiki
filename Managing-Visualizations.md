@@ -23,7 +23,7 @@ Visualization type (line, bar, scatter, etc.)
 Database Type *(MySQL or MS-SQL)*
 
 **DBHost:**
-Database server name or IP
+Database server name or IP *(MS-SQL may require instance name)*
 
 **DBName:**
 Database name
