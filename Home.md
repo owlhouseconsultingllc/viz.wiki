@@ -9,5 +9,5 @@ Live Demo available at:
 
 Mobile Ready:
 
-![Mobile Image](https://owlhousellc.com/oh_sample3.png)
+![Mobile Image](https://owlhousellc.com/oh_sample3.png) ![Mobile Image](https://owlhousellc.com/oh_mobile_sm.gif)
 
