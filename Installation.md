@@ -1,4 +1,4 @@
-**Installation Notes:** Using MySQL, create the database and associated credentials and then run the *install_viz.sql* found in the install directory. Include your connection information and credentials in the *config.php* file.
+**Installation Notes:** Using MySQL, create the *viz* database and associated credentials.  Next, run the *install_viz.sql* found in the install directory. Include your connection information and credentials in the *config.php* file.
 
 The default admin credentials are as follows:
 
