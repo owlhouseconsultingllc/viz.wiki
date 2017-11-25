@@ -5,7 +5,7 @@ Welcome to the viz wiki!
 Live Demo available at:
      https://owlhousellc.com/livedemo
 
-![Dashboard Image](https://owlhousellc.com/oh_sample1.png)
+![Dashboard Image](https://owlhousellc.com/oh_tablet_md.jpeg)
 
 Mobile Ready:
 
